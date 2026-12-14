@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琪琪电视剧电影在线观看_热播剧集高清片库_影视资源在线平台</title>
+<meta name="description" content="琪琪电视剧电影在线观看平台，汇集热播国产剧、经典电影与高分影视片单，支持在线观看、分类筛选与收藏，陪你轻松找到想看的剧集与电影。">
+<meta name="keywords" content="琪琪电视剧电影在线观看,热播剧集,高清电影,影视片库,在线观看">
+<meta name="theme-color" content="#12335c">
+<link rel="canonical" href="https://www.qiqifilm-online.example/">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#e08a2e;
+  --brand-3:#2b8a8a;
+  --ink:#16202c;
+  --ink-2:#3f4f60;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(18,51,92,.09);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(140deg,var(--brand),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700}
+nav.main ul{list-style:none;display:flex;gap:22px;margin:0;padding:0}
+nav.main a{color:var(--ink-2);font-size:.94rem;padding:6px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-color:var(--brand-2);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid var(--brand);background:var(--brand);color:#fff;
+  padding:9px 18px;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:transform .18s,background .18s,box-shadow .18s;
+  font-family:inherit;
+}
+.btn:hover{background:#0b3a63;transform:translateY(-1px);box-shadow:var(--shadow);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover{background:#e8f0f9}
+.btn.amber{background:var(--brand-2);border-color:var(--brand-2)}
+.btn.amber:hover{background:#c2741f}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:40px;cursor:pointer;padding:0}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(224,138,46,.42),transparent 60%),
+    radial-gradient(800px 380px at 8% 110%,rgba(43,138,138,.45),transparent 60%),
+    linear-gradient(120deg,#0d3a63,#12335c 55%,#1b4a72);
+  padding:64px 0 72px;
+}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}
+.hero .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:4px 12px;border-radius:999px;margin-bottom:16px}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffd39b}
+.hero p.lead{color:#d8e5f2;font-size:1.02rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:18px;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{margin-top:12px;font-size:.86rem;color:#cfe0f0}
+.hero-stats{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:#c8dbaa;color:#cfe0f0}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+/* sections */
+section.block{padding:60px 0}
+section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:720px;margin-bottom:32px}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;display:block;margin-bottom:6px}
+.sec-head p{color:var(--ink-2)}
+/* cards */
+.grid{display:grid;gap:22px}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g2{grid-template-columns:repeat(2,1fr)}
+.grid.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(18,51,92,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d6ea}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:16px 18px 18px}
+.card .tag{
+  display:inline-block;font-size:.75rem;color:var(--brand);
+  background:#e8f0f9;border-radius:6px;padding:2px 8px;margin-bottom:8px;
+}
+.card h3{margin-bottom:6px}
+.card p{font-size:.9rem;color:var(--ink-2);margin-bottom:10px}
+.card .meta{font-size:.8rem;color:#6b7c8f;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto}
+.fav{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.78rem;padding:4px 12px;cursor:pointer;color:var(--ink-2);font-family:inherit;
+  transition:.2s;
+}
+.fav:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.fav.on{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+/* filter */
+.filter-bar{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px;
+}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:0;padding:10px 14px;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;font-family:inherit;color:var(--ink);background:#f8fafd;
+}
+.filter-bar input[type=search]:focus{outline:2px solid #a9c9e6;outline-offset:1px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:7px 14px;font-size:.85rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-3)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{display:none;text-align:center;color:var(--ink-2);padding:30px;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+/* list */
+.feature-list{display:grid;gap:18px}
+.feature{
+  display:grid;grid-template-columns:190px 1fr;gap:20px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;align-items:start;transition:box-shadow .2s,transform .2s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.feature img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.feature h3{margin-bottom:4px}
+.feature p{font-size:.92rem;color:var(--ink-2);margin-bottom:8px}
+.feature .meta{font-size:.8rem;color:#6b7c8f}
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px;margin-bottom:12px;
+}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:10px;color:var(--ink-2);font-size:.93rem}
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#0f4c81,#1b6b8a);
+  color:#fff;border-radius:18px;padding:38px 34px;margin:0;
+  display:grid;grid-template-columns:1.3fr .7fr;gap:26px;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d5e6f2;margin-bottom:0}
+.cta .btn.amber{white-space:nowrap}
+/* footer */
+footer.site{background:#0e2740;color:#b8cadb;padding:52px 0 26px;font-size:.9rem}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:12px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:8px}
+footer a{color:#b8cadb}
+footer a:hover{color:#ffd39b}
+footer .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;font-size:.82rem;color:#8fa6bb;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+/* misc interactive */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#12335c;color:#fff;padding:11px 20px;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:110;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.like{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:5px 14px;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+}
+.like:hover{border-color:#e08a2e;color:#c2741f}
+.like.on{background:#fdf0e2;border-color:#e08a2e;color:#c2741f}
+.tagline{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.tagline span{font-size:.78rem;background:#eef3f9;color:var(--brand);border-radius:6px;padding:3px 9px}
+.notice{
+  background:#eef6f4;border-left:4px solid var(--brand-3);
+  border-radius:8px;padding:14px 18px;font-size:.9rem;color:#235b5b;margin-bottom:26px;
+}
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-card{max-width:520px}
+  .grid.g4{grid-template-columns:repeat(2,1fr)}
+  footer .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:66px;background:#fff;
+    border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:8px 20px 18px}
+  nav.main li{border-bottom:1px solid var(--line)}
+  nav.main li:last-child{border-bottom:none}
+  nav.main a{display:block;padding:12px 0;border-bottom:none}
+  .burger{display:block}
+  .grid.g3,.grid.g2,.grid.g4{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature img{aspect-ratio:16/9}
+  .cta{grid-template-columns:1fr;padding:28px 22px}
+  section.block{padding:44px 0}
+  .hero{padding:46px 0 54px}
+  footer .fgrid{grid-template-columns:1fr}
+  .nav-actions .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="dot">琪</span>琪琪电视剧电影在线观看</div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热播推荐</a></li>
+        <li><a href="#library">影视片库</a></li>
+        <li><a href="#picks">精选长剧</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn ghost" href="#library">开始筛选</a>
+      <a class="btn amber" href="#hot">今日热播</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">电视剧 · 电影 · 在线观看</span>
+        <h1 id="heroTitle">在<em>琪琪电视剧电影在线观看</em>，把想追的剧与想看的电影一次找齐</h1>
+        <p class="lead">从年代家庭剧到都市悬疑，从院线新片到口碑佳作，琪琪电视剧电影在线观看以清晰分类和真实片单，帮你用更少的时间挑到更合口味的作品。挑剧不再靠运气，按题材、年份、评分就能一步步缩小范围。</p>
+        <div class="hero-actions">
+          <a class="btn amber" href="#hot">查看本周热播</a>
+          <a class="btn ghost" href="#guide" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)">了解观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>860+</b>可检索剧集与影片</div>
+          <div><b>26</b>细分题材标签</div>
+          <div><b>每日</b>更新片单推荐</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="琪琪电视剧电影在线观看的影视片单主题画面，影院座椅与银幕光影">
+        <p class="cap">本周编辑片单：适合一口气连看的三部家庭题材长剧</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">本周热播</span>
+        <h2 id="hotTitle">近期讨论度高的剧集与电影</h2>
+        <p>这一组片单来自琪琪电视剧电影在线观看的编辑整理与用户收藏趋势，覆盖家庭、悬疑、都市、历史等方向，适合在通勤、周末或假期集中观看。每张卡片都可以收藏，方便之后回到片库继续筛选。</p>
+      </div>
+      <div class="grid g3" id="hotGrid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="家庭题材长剧的居家客厅场景，对应琪琪电视剧电影在线观看热播剧推荐">
+          <div class="body">
+            <span class="tag">家庭长剧</span>
+            <h3>灯火长街</h3>
+            <p>以三代人同住一栋老楼为线索，讲述旧城改造中一家人的取舍与和解，节奏舒缓，适合喜欢生活流叙事的观众。</p>
+            <div class="meta"><span>42 集 · 家庭 / 年代</span><button class="fav" data-name="灯火长街" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="悬疑剧集常用夜景画面，对应琪琪电视剧电影在线观看悬疑剧片单">
+          <div class="body">
+            <span class="tag">悬疑剧集</span>
+            <h3>雾港来信</h3>
+            <p>一封寄错的信牵出十年前的旧案，双线叙事的结构让线索层层回收，适合一次连看三到四集。</p>
+            <div class="meta"><span>24 集 · 悬疑 / 都市</span><button class="fav" data-name="雾港来信" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="电影放映与片头画面，对应琪琪电视剧电影在线观看院线电影推荐">
+          <div class="body">
+            <span class="tag">院线电影</span>
+            <h3>候鸟时分</h3>
+            <p>公路题材的原创电影，镜头干净、配乐克制，讨论离家与归途，适合在安静时段单独观看。</p>
+            <div class="meta"><span>118 分钟 · 剧情 / 公路</span><button class="fav" data-name="候鸟时分" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=640&q=70" alt="古装历史剧场景画面，对应琪琪电视剧电影在线观看历史剧推荐">
+          <div class="body">
+            <span class="tag">历史剧</span>
+            <h3>山河旧卷</h3>
+            <p>以文献整理者视角展开的历史剧，把制度、风俗与日常放进故事里，题材偏厚重但节奏平稳。</p>
+            <div class="meta"><span>38 集 · 历史 / 群像</span><button class="fav" data-name="山河旧卷" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="影院银幕光影，对应琪琪电视剧电影在线观看口碑影片片单">
+          <div class="body">
+            <span class="tag">口碑电影</span>
+            <h3>第二十四格</h3>
+            <p>关于短片剧组的小成本作品，把拍摄现场的混乱与坚持拍得真实，懂一点幕后流程会看得更有意思。</p>
+            <div class="meta"><span>96 分钟 · 剧情 / 行业</span><button class="fav" data-name="第二十四格" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=640&q=70" alt="都市夜景与街道，对应琪琪电视剧电影在线观看都市情感剧">
+          <div class="body">
+            <span class="tag">都市情感</span>
+            <h3>夜色递送</h3>
+            <p>以夜间配送员为切口，串起十几个普通人的夜晚故事，单集独立、整体成线，碎片时间也友好。</p>
+            <div class="meta"><span>20 集 · 都市 / 单元</span><button class="fav" data-name="夜色递送" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">分类片库</span>
+        <h2 id="libTitle">按题材筛选你想看的剧与电影</h2>
+        <p>在琪琪电视剧电影在线观看的片库里，输入关键词或点选题材标签，下方片单会实时过滤。所有条目都标注了时长、集数与题材，先看简介再决定是否加入收藏，能省下不少试错时间。</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索剧名或题材，例如：悬疑、家庭、公路电影" aria-label="按剧名或题材搜索片库">
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip on" data-cat="all">全部</button>
+          <button class="chip" data-cat="剧集">剧集</button>
+          <button class="chip" data-cat="电影">电影</button>
+          <button class="chip" data-cat="悬疑">悬疑</button>
+          <button class="chip" data-cat="家庭">家庭</button>
+          <button class="chip" data-cat="历史">历史</button>
+        </div>
+      </div>
+      <div class="grid g3" id="libGrid">
+        <article class="card" data-cat="剧集 家庭 年代" data-title="灯火长街 家庭 年代 剧集">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=640&q=70" alt="老城街巷与窗户灯光，琪琪电视剧电影在线观看家庭剧《灯火长街》片库图">
+          <div class="body">
+            <span class="tag">剧集 · 家庭</span>
+            <h3>灯火长街</h3>
+            <p>老楼拆迁引出的家庭群像，围绕照顾长辈、子女教育与旧友重逢展开，适合全家一起看。</p>
+            <div class="meta"><span>42 集 · 2025</span><button class="fav" data-name="灯火长街" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="剧集 悬疑 都市" data-title="雾港来信 悬疑 都市 剧集">
+          <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=640&q=70" alt="雨夜港口与路灯，琪琪电视剧电影在线观看悬疑剧《雾港来信》片库图">
+          <div class="body">
+            <span class="tag">剧集 · 悬疑</span>
+            <h3>雾港来信</h3>
+            <p>错寄信件成为破案钥匙，时间线在过去与现在之间切换，细节埋得比较密，建议专心看。</p>
+            <div class="meta"><span>24 集 · 2026</span><button class="fav" data-name="雾港来信" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="电影 剧情 公路" data-title="候鸟时分 电影 剧情 公路">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=640&q=70" alt="公路与远处山峦，琪琪电视剧电影在线观看公路电影《候鸟时分》片库图">
+          <div class="body">
+            <span class="tag">电影 · 剧情</span>
+            <h3>候鸟时分</h3>
+            <p>一段跨越三省的返乡旅程，把家庭矛盾放在行路中慢慢化开，结尾留白处理得比较克制。</p>
+            <div class="meta"><span>118 分钟 · 2025</span><button class="fav" data-name="候鸟时分" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="剧集 历史 群像" data-title="山河旧卷 历史 群像 剧集">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="古代典籍与书案意象，琪琪电视剧电影在线观看历史剧《山河旧卷》片库图">
+          <div class="body">
+            <span class="tag">剧集 · 历史</span>
+            <h3>山河旧卷</h3>
+            <p>从一部地方志的整理过程切入，带动几代人的命运，服化与场景考据感较强。</p>
+            <div class="meta"><span>38 集 · 2024</span><button class="fav" data-name="山河旧卷" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="电影 剧情 行业" data-title="第二十四格 电影 剧情 行业">
+          <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=640&q=70" alt="摄影机与片场设备，琪琪电视剧电影在线观看行业电影《第二十四格》片库图">
+          <div class="body">
+            <span class="tag">电影 · 行业</span>
+            <h3>第二十四格</h3>
+            <p>小成本剧组的一天，把预算、天气与情绪全部堆在同一条时间线上，节奏紧凑。</p>
+            <div class="meta"><span>96 分钟 · 2026</span><button class="fav" data-name="第二十四格" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="剧集 都市 单元" data-title="夜色递送 都市 单元 剧集">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=70" alt="夜间城市高楼灯光，琪琪电视剧电影在线观看都市单元剧《夜色递送》片库图">
+          <div class="body">
+            <span class="tag">剧集 · 都市</span>
+            <h3>夜色递送</h3>
+            <p>一集一个夜晚故事，配送路线串起写字楼、医院与老小区，适合碎片时间看。</p>
+            <div class="meta"><span>20 集 · 2025</span><button class="fav" data-name="夜色递送" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="电影 悬疑 犯罪" data-title="逆向站台 电影 悬疑 犯罪">
+          <img src="https://images.unsplash.com/photo-1516216628859-9bccecab13ca?auto=format&fit=crop&w=640&q=70" alt="深夜地铁站台，琪琪电视剧电影在线观看悬疑电影《逆向站台》片库图">
+          <div class="body">
+            <span class="tag">电影 · 悬疑</span>
+            <h3>逆向站台</h3>
+            <p>末班地铁里的一次错误下站，牵出一起旧案，叙事干净，线索回收得比较利落。</p>
+            <div class="meta"><span>108 分钟 · 2026</span><button class="fav" data-name="逆向站台" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="剧集 家庭 治愈" data-title="慢火小馆 家庭 治愈 剧集">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=640&q=70" alt="温暖小餐馆内景，琪琪电视剧电影在线观看治愈剧《慢火小馆》片库图">
+          <div class="body">
+            <span class="tag">剧集 · 治愈</span>
+            <h3>慢火小馆</h3>
+            <p>一家只做三菜一汤的小店，客人进进出出，故事在灶台边慢慢铺开。</p>
+            <div class="meta"><span>16 集 · 2025</span><button class="fav" data-name="慢火小馆" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="电影 剧情 纪实" data-title="长夜有灯 电影 剧情 纪实">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=640&q=70" alt="山间夜色与远处灯火，琪琪电视剧电影在线观看纪实风格电影《长夜有灯》片库图">
+          <div class="body">
+            <span class="tag">电影 · 纪实</span>
+            <h3>长夜有灯</h3>
+            <p>以乡村夜间照明工程为背景的纪实风格电影，视角落到普通电工与村民身上。</p>
+            <div class="meta"><span>102 分钟 · 2024</span><button class="fav" data-name="长夜有灯" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的片目，换个关键词或点选“全部”再试一次。</p>
+    </div>
+  </section>
+
+  <section class="block" id="picks" aria-labelledby="pickTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">编辑精选</span>
+        <h2 id="pickTitle">值得花整晚时间看的三部长剧</h2>
+        <p>长剧最怕中途弃剧，选片时先看人物线是否站得住、节奏是否稳定。下面三部分别对应家庭、悬疑与历史三个方向，是琪琪电视剧电影在线观看片库里回看率较高的作品，简介写清了观看门槛。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=480&q=70" alt="家庭聚餐场景，琪琪电视剧电影在线观看长剧《灯火长街》精选配图">
+          <div>
+            <h3>《灯火长街》：把家庭矛盾放在具体生活里</h3>
+            <p>剧集没有把冲突写成简单的对错，而是通过换房、照护与教育三件事，把一家人的分歧摊在饭桌上。人物说话方式接近日常，情绪积压到关键节点才释放，适合喜欢慢热的观众。前六集交代人物关系可以快进倍速，第七集之后节奏会明显收紧。</p>
+            <p class="meta">推荐指数 ★★★★☆ · 适合与家人共看 · 42 集</p>
+            <div class="tagline"><span>家庭群像</span><span>年代生活</span><span>慢热长剧</span></div>
+            <button class="like" data-count="248" aria-pressed="false">♡ 有用 <b>248</b></button>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1499750310159-5bcd3f5a5f5f?auto=format&fit=crop&w=480&q=70" alt="桌面信件与台灯，琪琪电视剧电影在线观看悬疑长剧《雾港来信》精选配图">
+          <div>
+            <h3>《雾港来信》：线索密集，适合专注观看</h3>
+            <p>双时间线是本剧的核心安排，每一集都会给出一点新信息，再回收前面的伏笔。看的时候建议随手记下人物出场顺序，中段有一集把身份关系整体翻转，信息量较大。如果不习惯强注意力的剧集，可以隔天看两集，避免细节串不起来。</p>
+            <p class="meta">推荐指数 ★★★★☆ · 建议专注观看 · 24 集</p>
+            <div class="tagline"><span>双线叙事</span><span>悬疑推理</span><span>都市背景</span></div>
+            <button class="like" data-count="196" aria-pressed="false">♡ 有用 <b>196</b></button>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=480&q=70" alt="摊开的旧书与手稿，琪琪电视剧电影在线观看历史剧《山河旧卷》精选配图">
+          <div>
+            <h3>《山河旧卷》：适合愿意慢下来的观众</h3>
+            <p>故事从整理地方文献开始，把制度史与普通人的生计揉在一起。台词偏书面，场景考据细致，前两集信息密度较高，建议先看一遍背景说明再进入正片。它不属于强情节类型，但人物层次丰富，看完会想再翻翻相关史料。</p>
+            <p class="meta">推荐指数 ★★★★☆ · 需要耐心 · 38 集</p>
+            <div class="tagline"><span>历史群像</span><span>文献考据</span><span>沉稳叙事</span></div>
+            <button class="like" data-count="154" aria-pressed="false">♡ 有用 <b>154</b></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观看指南</span>
+        <h2 id="guideTitle">怎样在有限时间里找到合适的剧与片</h2>
+        <p>片库变多之后，挑片本身成了负担。以下四条经验来自长期使用琪琪电视剧电影在线观看的用户反馈，重点在于先确定观看场景，再决定片长与题材，避免开播十分钟才发现不合口味。</p>
+      </div>
+      <div class="notice">小提示：先用题材标签缩小范围，再用搜索框输入片名确认，最后看简介里的集数与时长，三步基本能筛掉大部分不适合的选项。</div>
+      <div class="grid g2">
+        <article class="card"><div class="body">
+          <span class="tag">场景匹配</span>
+          <h3>先看可用时长，再选题材</h3>
+          <p>只有四十分钟就选单元剧或短片，整晚有空再打开长剧。电影适合一次性看完，剧集则要考虑连看是否会打断节奏。把可用时间写在便签上，筛选会快很多。</p>
+        </div></article>
+        <article class="card"><div class="body">
+          <span class="tag">口碑交叉</span>
+          <h3>不只看高分，也看评价里的理由</h3>
+          <p>同样是高分，有人夸表演，有人夸节奏。先读两三条带理由的评价，判断对方在意的点和你是否一致，比单看分数更可靠。</p>
+        </div></article>
+        <article class="card"><div class="body">
+          <span class="tag">连续追剧</span>
+          <h3>长剧先试前三集</h3>
+          <p>前三集通常会把主要人物与核心冲突铺开，能判断节奏是否合拍。如果第三集结束仍提不起兴趣，换片比硬看更省时间。</p>
+        </div></article>
+        <article class="card"><div class="body">
+          <span class="tag">片单管理</span>
+          <h3>用收藏夹替代临时记忆</h3>
+          <p>看到感兴趣但暂时没空看的，先点收藏。收藏会在本站当前浏览状态中保留标记，下次回来先看收藏列表，比重新翻片库要高效。</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于琪琪电视剧电影在线观看的常见疑问</h2>
+        <p>下面整理了几个使用片库时最常被问到的问题，涉及筛选方式、片单更新与收藏标记的含义，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>片库里的题材标签和搜索框可以一起使用吗？</summary>
+          <p>可以。先点选题材标签缩小范围，再在搜索框输入关键词，两个条件会同时生效。如果结果为空，说明当前组合没有匹配条目，点“全部”重置即可。</p>
+        </details>
+        <details>
+          <summary>收藏按钮的状态会一直保留吗？</summary>
+          <p>收藏标记保存在当前浏览会话中，用于方便回看已挑中的片目。刷新页面后标记会重置，建议在决定观看前把片名记下来。</p>
+        </details>
+        <details>
+          <summary>片单多久更新一次？</summary>
+          <p>热播推荐板块按周整理，编辑精选会随新片上线调整。片库条目以题材与时长为主要标注维度，便于快速判断是否符合观看需求。</p>
+        </details>
+        <details>
+          <summary>简介中的年份和集数代表什么？</summary>
+          <p>年份指片目上线或公映的年份，集数代表剧集总长。电影以分钟数标注时长，方便你按可用时间选择。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">今晚就从片库挑一部</h2>
+          <p>把时间留给内容本身，分类和筛选交给琪琪电视剧电影在线观看。现在回到片库，按题材挑一部，先看简介再决定要不要收藏。</p>
+        </div>
+        <a class="btn amber" href="#library">进入影视片库</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>琪琪电视剧电影在线观看</h3>
+        <p>专注剧集与电影的片单整理与分类检索，提供题材标签、时长标注与编辑推荐，帮助你更快找到合适的观看内容。</p>
+      </div>
+      <div>
+        <h3>片库导航</h3>
+        <ul>
+          <li><a href="#hot">本周热播</a></li>
+          <li><a href="#library">影视片库</a></li>
+          <li><a href="#picks">编辑精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#library">题材筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#hot">家庭长剧</a></li>
+          <li><a href="#hot">悬疑剧集</a></li>
+          <li><a href="#hot">口碑电影</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 琪琪电视剧电影在线观看 · 保留所有权利</span>
+      <span>页面内容为片单整理与观看建议，更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"琪琪电视剧电影在线观看",
+  "alternateName":"琪琪影视片库",
+  "url":"https://www.qiqifilm-online.example/",
+  "description":"琪琪电视剧电影在线观看平台，汇集热播剧集、口碑电影与编辑片单，支持按题材筛选与收藏。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qiqifilm-online.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 收藏状态切换
+  var favs=document.querySelectorAll('.fav');
+  favs.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?('已将《'+btn.dataset.name+'》加入收藏'):('已取消收藏《'+btn.dataset.name+'》'));
+    });
+  });
+
+  // 点赞数字变化
+  var likes=document.querySelectorAll('.like');
+  likes.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var base=parseInt(btn.dataset.count,10);
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      b.textContent=on?(base+1):base;
+      btn.childNodes[0].nodeValue=on?'♥ 已标记 ':'♡ 有用 ';
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var input=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#libGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cats=card.dataset.cat||'';
+      var text=(card.dataset.title+' '+(card.textContent||'')).toLowerCase();
+      var catOk=activeCat==='all'||cats.indexOf(activeCat)>-1;
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+  if(input){
+    input.addEventListener('input',applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      activeCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  // 回到顶部
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
